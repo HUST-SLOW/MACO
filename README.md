@@ -11,10 +11,10 @@ Authors:  [Xurui Li](https://xrli-u.github.io/) | [Enjie Xu](https://github.com/
 
 Institutions: Huazhong University of Science and Technology
 
-### <img src="assets/memo/mako-star.png" width="35" alt=""> Paper: [Arxiv](https://arxiv.org/pdf/2410.14379.pdf)
+### <img src="assets/memo/mako-star.png" width="35" alt=""> Paper: [Arxiv](https://arxiv.org/pdf/2609.33353)
 
 ## <img src="assets/memo/mako-surprise.png" width="35" alt=""> Updates:
-***2026-12-07***
+***2026-12-10***
 
 The complete code of our method **MACO** is released.
 All image data and model weights can be downloaded below.
